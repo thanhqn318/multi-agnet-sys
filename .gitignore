@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+.next/
+target/
+*.class
+*.jar
+.env
+.env.local
+.vscode/
+
+# Source template projects (not part of output)
+ecommerce-swing-java-1-utc-dev/
+full-stack-school-main/
+next-ecommerce-completed/
